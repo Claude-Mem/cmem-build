@@ -1,0 +1,8 @@
+{
+  "name": "cmem-build",
+  "version": "0.1.0",
+  "description": "Intent-driven, self-improving engineering workflow",
+  "author": {"name": "Claude-Mem"},
+  "repository": "https://github.com/Claude-Mem/cmem-build",
+  "license": "Apache-2.0"
+}
